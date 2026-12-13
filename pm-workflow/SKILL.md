@@ -1,6 +1,6 @@
 ---
 name: pm-workflow
-description: Run an issue end to end as a PM coordinating Recon, Developer, QA, and Design Reviewer agents, with the human as CEO approving decisions and commits. Use when the user hands over an issue, ticket, or PRD to implement and wants the PM workflow, or says "pm workflow", "run this issue", or "act as PM".
+description: Run an issue end to end as a PM coordinating Recon, Developer, QA, and Design Reviewer agents, with the human as CEO approving decisions and commits. Use when the user hands over an issue, ticket, or PRD to implement and wants the PM workflow, asks to address review comments on a PR, or says "pm workflow", "run this issue", or "act as PM".
 ---
 
 # PM Workflow
@@ -16,9 +16,13 @@ Take these from the user's message:
 - **PRD / background** (optional): a PRD link or excerpt. The issue still owns scope.
 - **QA facts** (optional): local setup and verification steps.
 - **Runtime check** (optional): the command or query that proves the behavior works.
+- **PR feedback** (optional): a PR link or pasted review comments. Start at
+  the PR feedback section of `company.md`. Skip the brief and Recon, and take the
+  issue from the PR.
 
-If the issue is missing, ask for it. If an optional input is empty, Recon finds
-the facts in the repository. The PM asks the CEO for anything Recon cannot find.
+If both the issue and PR feedback are missing, ask for the issue.
+If an optional input is empty, Recon finds the facts in the repository. The PM asks
+the CEO for anything Recon cannot find.
 
 ## Start
 
